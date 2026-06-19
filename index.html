@@ -1,40 +1,449 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AgentHub Privacy Policy</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
-        h1 { border-bottom: 2px solid #eaecef; padding-bottom: 0.3em; }
-        h2 { margin-top: 24px; border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; }
-        .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eaecef; font-size: 0.9em; color: #666; }
+      :root {
+        --bg: #f5f7fb;
+        --surface: #ffffff;
+        --text: #1f2937;
+        --muted: #5b6472;
+        --border: #dbe3ef;
+        --primary: #1f5f9d;
+        --primary-soft: #e9f1fb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+          Arial, sans-serif;
+        line-height: 1.7;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top right, #e8f0fd 0, transparent 28%),
+          linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+      }
+
+      .page {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 32px 20px 48px;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, #1f5f9d 0%, #1c4e86 100%);
+        color: #ffffff;
+        border-radius: 24px;
+        padding: 28px 24px;
+        box-shadow: 0 20px 50px rgba(31, 95, 157, 0.18);
+      }
+
+      .hero h1 {
+        margin: 0 0 10px;
+        font-size: clamp(2rem, 3.2vw, 2.8rem);
+        line-height: 1.15;
+      }
+
+      .hero p {
+        margin: 0;
+        max-width: 720px;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 18px;
+      }
+
+      .chip {
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        font-size: 0.95rem;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 22px 20px;
+        margin-top: 18px;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.3rem;
+        color: var(--primary);
+      }
+
+      h3 {
+        margin: 18px 0 10px;
+        font-size: 1.02rem;
+        color: #163f69;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        margin: 0 0 12px 20px;
+        padding: 0;
+      }
+
+      li + li {
+        margin-top: 6px;
+      }
+
+      .note {
+        padding: 14px 16px;
+        border-radius: 16px;
+        background: var(--primary-soft);
+        border: 1px solid #cfe0f5;
+        color: #183d64;
+      }
+
+      .contact-grid {
+        display: grid;
+        gap: 10px;
+      }
+
+      .contact-item {
+        padding: 14px 16px;
+        border-radius: 14px;
+        background: #f8fafc;
+        border: 1px solid var(--border);
+      }
+
+      .contact-item strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      a {
+        color: var(--primary);
+      }
+
+      code {
+        background: #f2f6fb;
+        border: 1px solid #e0e8f3;
+        border-radius: 8px;
+        padding: 2px 6px;
+        font-family:
+          ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono",
+          monospace;
+        font-size: 0.95em;
+      }
+
+      .footer {
+        margin-top: 26px;
+        padding: 18px 0 0;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
+      @media (max-width: 640px) {
+        .page {
+          padding: 18px 14px 32px;
+        }
+
+        .hero,
+        .card {
+          border-radius: 18px;
+        }
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
+    <div class="page">
+      <section class="hero">
+        <h1>AgentHub Privacy Policy</h1>
+        <p>
+          This Privacy Policy explains how AgentHub processes business ledger
+          data, optional cloud backup data, premium activation information, and
+          support-related information when you use the app.
+        </p>
+        <div class="meta">
+          <div class="chip"><strong>Last updated:</strong> June 19, 2026</div>
+          <div class="chip"><strong>App:</strong> AgentHub</div>
+          <div class="chip"><strong>Audience:</strong> Mobile Money Agents</div>
+        </div>
+      </section>
 
-    <h1>AgentHub Privacy Policy</h1>
-    <p><strong>Last updated:</strong> June 18, 2026</p>
+      <section class="card">
+        <h2>1. Introduction</h2>
+        <p>
+          AgentHub ("we", "our", or "us") provides a mobile money agent ledger
+          app that helps users record transactions, expenses, balances, daily
+          closing reports, provider movement, and related business notes.
+        </p>
+        <p>
+          This Privacy Policy describes what information AgentHub processes, how
+          we use that information, where it is stored, when it may be sent to
+          cloud services, and what choices users have.
+        </p>
+      </section>
 
-    <h2>1. Introduction</h2>
-    <p>AgentHub ("we", "our", or "us") provides a mobile money agent ledger app that helps users record transactions, expenses, balances, daily closing reports, and related business notes.</p>
+      <section class="card">
+        <h2>2. Information We Process</h2>
 
-    <h2>2. Information We Process</h2>
-    <p>[ဒီနေရာမှာ သင့်ရဲ့ Privacy Policy Draft ထဲက အချက်အလက်တွေကို Paste ချပါ...]</p>
+        <h3>2.1 Information entered by the user</h3>
+        <p>
+          Depending on how you use AgentHub, the app may store information that
+          you manually enter, including:
+        </p>
+        <ul>
+          <li>Provider names</li>
+          <li>Transaction type</li>
+          <li>Customer phone number</li>
+          <li>Transaction amount</li>
+          <li>Service fee and profit</li>
+          <li>Destination or related provider</li>
+          <li>Reference number</li>
+          <li>Provider transaction ID</li>
+          <li>Screenshot reference text</li>
+          <li>Notes and remarks</li>
+          <li>Expense records</li>
+          <li>Daily closing records</li>
+          <li>Activity log entries</li>
+          <li>Provider balances and opening balances</li>
+        </ul>
 
-    <h2>8. User Choices & Data Deletion</h2>
-    <p><strong>Data Deletion Requests:</strong> If you have enabled cloud backup and wish to request the permanent deletion of your backup data from our Firebase servers, please contact us at <strong>[your-email@example.com]</strong> with your Hashed Device Identifier or Backup Code. We will process and delete your remote data within 7 business days.</p>
+        <h3>2.2 Device and premium subscription related information</h3>
+        <p>
+          If you use premium activation or cloud backup features, AgentHub may
+          process:
+        </p>
+        <ul>
+          <li>A hashed device identifier</li>
+          <li>Premium activation status</li>
+          <li>Premium plan name or plan ID</li>
+          <li>Premium expiration date</li>
+          <li>Backup code</li>
+        </ul>
 
-    <h2>12. Contact Us</h2>
-    <p>
-        <strong>Business Name:</strong> [သင့်လုပ်ငန်းအမည်]<br>
-        <strong>Support Email:</strong> [သင့်အီးမေးလ်]<br>
-        <strong>Telegram:</strong> [သင့်တယ်လီဂရမ်လင့်]
-    </p>
+        <h3>2.3 Reminder and app preference information</h3>
+        <p>
+          AgentHub may store local preference information such as:
+        </p>
+        <ul>
+          <li>App language</li>
+          <li>Theme mode</li>
+          <li>Currency settings</li>
+          <li>Default fee settings</li>
+          <li>Auto-lock settings</li>
+          <li>Reminder preferences</li>
+          <li>Cloud backup preferences</li>
+        </ul>
+      </section>
 
-    <div class="footer">
-        © 2026 AgentHub. All rights reserved.
+      <section class="card">
+        <h2>3. How We Use Information</h2>
+        <p>We use information processed by AgentHub to:</p>
+        <ul>
+          <li>Provide transaction ledger and reporting functionality</li>
+          <li>Calculate balances, fees, profits, and daily summaries</li>
+          <li>Support premium activation, validation, and restore</li>
+          <li>Create and restore optional cloud backups</li>
+          <li>Show local reminder notifications</li>
+          <li>
+            Improve reliability, device verification, fraud prevention, and
+            operational support for premium-related features
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Local Storage and Security</h2>
+        <p>
+          Most business records in AgentHub are stored locally on your device.
+        </p>
+        <p>Based on the current app implementation:</p>
+        <ul>
+          <li>Sensitive local app boxes are encrypted before storage</li>
+          <li>
+            The encryption key is stored using secure device storage where
+            supported
+          </li>
+          <li>PIN data is stored as a derived hash, not in plain text</li>
+        </ul>
+        <p>
+          Although we use reasonable technical safeguards, no method of storage
+          or transmission is completely secure.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Cloud Services and Optional Cloud Backup</h2>
+        <p>
+          AgentHub currently uses Google Firebase services for selected
+          features, including:
+        </p>
+        <ul>
+          <li>Premium activation and premium validation</li>
+          <li>Subscription plan loading</li>
+          <li>Support contact configuration</li>
+          <li>Optional cloud backup and restore</li>
+        </ul>
+
+        <p>
+          If cloud backup is enabled, AgentHub may upload selected data to our
+          cloud backend, including:
+        </p>
+        <ul>
+          <li>Providers</li>
+          <li>Transactions</li>
+          <li>Archived transactions</li>
+          <li>Expenses</li>
+          <li>Daily closing records</li>
+          <li>Activity logs</li>
+          <li>Provider fee settings</li>
+          <li>Backup code</li>
+          <li>Hashed device identifier</li>
+        </ul>
+
+        <div class="note">
+          <strong>Important:</strong> Cloud backup is an optional feature. If
+          cloud backup is disabled and premium-related remote features are not
+          used, much of your business data may remain only on your device.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>6. Notifications</h2>
+        <p>
+          If you enable reminder features, AgentHub may request notification
+          permission in order to show local reminder notifications, such as
+          backup reminders. These notifications are used for app functionality
+          and operational convenience.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Data Sharing</h2>
+        <p>We do not sell personal data.</p>
+        <p>
+          We do not currently use advertising SDKs in the app build reviewed for
+          this policy.
+        </p>
+        <p>
+          We may use service providers and infrastructure providers, including
+          Google Firebase, to operate premium features, support configuration,
+          and optional cloud backup services.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. User Choices and Data Deletion</h2>
+        <p>You may choose to:</p>
+        <ul>
+          <li>Use AgentHub without enabling optional cloud backup</li>
+          <li>Disable local reminder features</li>
+          <li>Not activate premium features</li>
+          <li>
+            Delete local app data by uninstalling the app or clearing app data
+            on your device
+          </li>
+        </ul>
+
+        <h3>8.1 Cloud backup deletion requests</h3>
+        <p>
+          If you have enabled cloud backup and want your remote backup data
+          removed from our Firebase backend, you may submit a deletion request
+          using the support contact details listed below.
+        </p>
+        <p>
+          To help us locate the correct backup safely, include at least one of
+          the following in your request:
+        </p>
+        <ul>
+          <li>Your backup code</li>
+          <li>Your hashed device identifier, if available</li>
+          <li>Your app support contact details and a short description</li>
+        </ul>
+        <p>
+          Once we verify the request, we aim to process eligible deletion
+          requests within <strong>7 business days</strong>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Children's Privacy</h2>
+        <p>
+          AgentHub is intended for business and operational use by mobile money
+          agents. It is not directed to children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>10. International Use</h2>
+        <p>
+          If cloud services are used, data may be processed on infrastructure
+          operated by third-party providers in countries outside your local
+          jurisdiction.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>11. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Updated versions
+          should be posted at the public Privacy Policy URL provided in the app
+          and, where applicable, in the Google Play listing.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>12. Contact Us</h2>
+        <p>
+          Replace the placeholder contact details below before publishing this
+          page publicly.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <strong>Business / Developer Name</strong>
+            <span>AgentHub</span>
+          </div>
+          <div class="contact-item">
+            <strong>Support Email</strong>
+            <span>[your-support-email@example.com]</span>
+          </div>
+          <div class="contact-item">
+            <strong>Website</strong>
+            <span>[https://yourdomain.com]</span>
+          </div>
+          <div class="contact-item">
+            <strong>Telegram</strong>
+            <span>[@your_support]</span>
+          </div>
+          <div class="contact-item">
+            <strong>Viber</strong>
+            <span>[+959xxxxxxxxx]</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer">
+        <p>
+          If you publish this document for Google Play, make sure the support
+          email, website URL, Telegram, and Viber details are replaced with your
+          real production contact information.
+        </p>
+        <p>&copy; 2026 AgentHub. All rights reserved.</p>
+      </div>
     </div>
-
-</body>
+  </body>
 </html>
